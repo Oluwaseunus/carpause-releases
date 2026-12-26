@@ -1,7 +1,2 @@
-- Covers and lyrics load much faster on slow connections, starting with a small cover that sharpens.
-- The last 500 songs are saved, so they show at once and work offline.
-- The next song is loaded early when the phone or album order gives it away.
-- Tap a lyric to jump there. Over Bluetooth this is approximate and depends on the music app.
-- Choose which side the song and lyrics sit on.
-- Clearer text, plus a font setting that accepts your own font file.
-- Settings now make it clear when your phone is being read through the car's own Bluetooth.
+- Tapping a lyric now only works where the jump is exact, which means music apps on the car screen. The slow rewind and
+  fast-forward method for phones over Bluetooth is gone.
