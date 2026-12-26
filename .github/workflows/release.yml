@@ -1,0 +1,20 @@
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [version.txt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat version.txt)
+          gh release create "v$version" CarPause.apk --title "CarPause $version" --notes-file RELEASE_NOTES.md --target "$GITHUB_SHA"
