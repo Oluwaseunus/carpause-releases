@@ -1,2 +1,6 @@
-- Tapping a lyric now only works where the jump is exact, which means music apps on the car screen. The slow rewind and
-  fast-forward method for phones over Bluetooth is gone.
+- Swipe sideways to skip songs. The next cover slides in when it is known, and Settings has the direction.
+- Settings is easier to read, and every row and button now responds to a touch.
+- Showing lyrics, opening Settings and switching options move more smoothly. The cover no longer flashes grey on the way back.
+- Long lyrics break into even lines.
+- The progress bar stays centred, and lines up with the buttons on very wide screens.
+- Long titles stay still when animations are turned off in Android.
